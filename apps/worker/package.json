@@ -1,0 +1,26 @@
+{
+  "name": "@agent/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup src/index.ts --format esm --clean",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agent/agent-runtime": "workspace:*",
+    "@agent/artifact-store": "workspace:*",
+    "@agent/contracts": "workspace:*",
+    "@agent/github-adapter": "workspace:*",
+    "@agent/llm-gateway": "workspace:*",
+    "@agent/memory-system": "workspace:*",
+    "@agent/orchestrator": "workspace:*",
+    "@agent/platform-store": "workspace:*",
+    "@agent/plan-manager": "workspace:*",
+    "@agent/policy-engine": "workspace:*",
+    "@agent/tool-registry": "workspace:*",
+    "@agent/workspace-runner": "workspace:*"
+  }
+}

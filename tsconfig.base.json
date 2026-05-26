@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023", "DOM"],
+    "baseUrl": ".",
+    "allowJs": false,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "declaration": true,
+    "sourceMap": true,
+    "paths": {
+      "@agent/contracts": ["packages/contracts/src/index.ts"],
+      "@agent/platform-store": ["packages/platform-store/src/index.ts"],
+      "@agent/repository-profiles": ["packages/repository-profiles/src/index.ts"],
+      "@agent/policy-engine": ["packages/policy-engine/src/index.ts"],
+      "@agent/tool-registry": ["packages/tool-registry/src/index.ts"],
+      "@agent/context-manager": ["packages/context-manager/src/index.ts"],
+      "@agent/command-runner": ["packages/command-runner/src/index.ts"],
+      "@agent/memory-system": ["packages/memory-system/src/index.ts"],
+      "@agent/plan-manager": ["packages/plan-manager/src/index.ts"],
+      "@agent/orchestrator": ["packages/orchestrator/src/index.ts"],
+      "@agent/llm-gateway": ["packages/llm-gateway/src/index.ts"],
+      "@agent/agents": ["packages/agents/src/index.ts"],
+      "@agent/react-runtime": ["packages/react-runtime/src/index.ts"],
+      "@agent/agent-runtime": ["packages/agent-runtime/src/index.ts"],
+      "@agent/workspace-runner": ["packages/workspace-runner/src/index.ts"],
+      "@agent/artifact-store": ["packages/artifact-store/src/index.ts"],
+      "@agent/github-adapter": ["packages/github-adapter/src/index.ts"]
+    }
+  }
+}

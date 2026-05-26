@@ -1,0 +1,19 @@
+{
+  "name": "@agent/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup src/index.ts --format esm --clean",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@agent/contracts": "workspace:*",
+    "@agent/platform-store": "workspace:*",
+    "@agent/repository-profiles": "workspace:*",
+    "fastify": "^5.8.5"
+  }
+}
